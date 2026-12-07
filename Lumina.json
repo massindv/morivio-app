@@ -1,0 +1,52 @@
+{
+  "catalogName": "Lumina GitHub Hub",
+  "live": [
+    {
+      "title": "CNN Live",
+      "group": "News • YouTube Live",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg",
+      "url": "https://www.youtube.com/@CNN/live"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Featured YouTube Movie",
+      "group": "Movies • YouTube",
+      "description": "Standalone feature film streamed directly in Lumina TV.",
+      "cover": "https://i.ytimg.com/vi/X6U3loWAiP4/maxresdefault.jpg",
+      "poster": "https://i.ytimg.com/vi/X6U3loWAiP4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X6U3loWAiP4"
+    }
+  ],
+  "shows": [
+    {
+      "title": "Hikayate Chama",
+      "group": "Series • Arabic Drama",
+      "description": "حكايات شامة - سلسلة قصصية مصورة.",
+      "verticalPoster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGf9ihShyBVH7hJy9vAF1LEH58ptQ8-qk7WznyNdDeMwj5xkCHEU1xJQ8&s=10",
+      "poster": "https://i.ytimg.com/vi/6DCifc_DwO4/maxresdefault.jpg",
+      "episodes": [
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 1,
+          "title": "حكايات شامة - الحلقة 1",
+          "poster": "https://i.ytimg.com/vi/6DCifc_DwO4/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=6DCifc_DwO4"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 2,
+          "title": "حكايات شامة - الحلقة 2",
+          "poster": "https://i.ytimg.com/vi/tQsNVEVXGYE/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=tQsNVEVXGYE"
+        }
+      ]
+    },
+    {
+      "title": "YouTube Show Playlist",
+      "group": "Series • YouTube Shows",
+      "description": "Auto-fetched series episodes from YouTube Show playlist.",
+      "url": "https://www.youtube.com/show/VLPL6tDa8neN6tGVgD4BxTlS6Ro30L0-3C7h?sbp=QAE%253D"
+    }
+  ]
+}
