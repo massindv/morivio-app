@@ -9,11 +9,32 @@
       "offlineurl": "https://raw.githubusercontent.com/MassinDV/videos/main/offlintv.m3u8"
 },
     {
+      "id": "maquran.live",
+      "title": "MA Quran TV",
+      "group": "Quran TV",
+      "logo": "https://forja.ma/cartoony.png",
+      "config_url": "https://dl.dropboxusercontent.com/scl/fi/bourexxnzuxnpxy0defh4/quran-tv.json?rlkey=xsnm38ym1nanoru4n9zdpp45l&st=jomkst2o&dl=0"
+    },
+	    {
+      "id": "odessy.live",
+      "title": "Odessy TV",
+      "group": "Virtual Live • Cartoons",
+      "logo": "https://forja.ma/cartoony.png",
+      "config_url": "https://odysee.com/$/playlist/db09c787d157115a7a3dcd767a0977cd5d6abd3e
+    },
+	    {
+      "id": "weestars.live",
+      "title": "WeeStars TV",
+      "group": "Virtual Live • Cartoons",
+      "logo": "https://forja.ma/cartoony.png",
+      "config_url": "https://rumble.com/playlists/eJ7TtXMa1Z8"
+    },
+	    {
       "id": "cartoony.live",
       "title": "Cartoony TV",
       "group": "Virtual Live • Cartoons",
       "logo": "https://forja.ma/cartoony.png",
-      "config_url": "https://dl.dropboxusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
+      "config_url": "https://raw.githubusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
     },
     {
       "id": "yt-movies-24-7",
