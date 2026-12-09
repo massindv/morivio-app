@@ -13,14 +13,14 @@
       "title": "MA Quran TV",
       "group": "Quran TV",
       "logo": "https://forja.ma/cartoony.png",
-      "config_url": "https://dl.dropboxusercontent.com/scl/fi/bourexxnzuxnpxy0defh4/quran-tv.json?rlkey=xsnm38ym1nanoru4n9zdpp45l&st=jomkst2o&dl=0"
+      "config_url": "https://dl.dropboxusercontent.com/scl/fi/bourexxnzuxnpxy0defh4/quran-tv.json?rlkey=xsnm38ym1nanoru4n9zdpp45l&st=jomkst2o&dl=1"
     },
     {
       "id": "cartoony.live",
       "title": "Cartoony TV",
       "group": "Virtual Live • Cartoons",
       "logo": "https://forja.ma/cartoony.png",
-      "config_url": "https://raw.githubusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
+      "config_url": "https://dl.dropboxusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=1"
     },
     {
       "id": "yt-movies-24-7",
@@ -52,8 +52,6 @@
       "title": "Rif Live Radio",
       "group": "Live Radio",
       "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
-      "logo": "https://example.com/logo.png",
-      "backgroundImage": "https://example.com/bg.jpg",
       "backgroundColor": "#1A2234",
       "url": "https://stream.zeno.fm/vqzasnxok3vvv.pls"
     },
@@ -62,9 +60,8 @@
       "title": "Rif Classic Virtual FM",
       "group": "Virtual Radio",
       "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
-      "logo": "https://example.com/rif-logo.png",
       "backgroundColor": "#16202A",
-      "tracks_config": "rif-virtual-tracks.json"
+      "config_url": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=0"
     }
   ],
   "shows": [
@@ -79,7 +76,7 @@
       "introStartSec": 0,
       "introEndSec": 85,
       "outroStartSec": 1680,
-      "episodes_config": "hikayate-chama-episodes.json"
+      "episodes_config": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=0"
     },
     {
       "title": "Hdidan",
@@ -92,7 +89,7 @@
       "introStartSec": 0,
       "introEndSec": 122,
       "outroLeadSec": 122,
-      "episodes_config": "hdidan-episodes.json"
+      "episodes_config": "https://dl.dropboxusercontent.com/scl/fi/f1jx4ss1l2ivg0zbyx7in/hdidan-episodes.json?rlkey=poci9xabiyjyak29v7yvzmgx4&st=t3ielkzs&dl=0"
     }
   ]
 }
