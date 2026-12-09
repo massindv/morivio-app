@@ -72,7 +72,7 @@
       "group": "Virtual Radio",
       "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
       "backgroundColor": "#16202A",
-      "backgroundImage": "https://thumbs.odycdn.com/640558d3716c55af113c879f24ed307b.webp"
+      "backgroundImage": "https://thumbs.odycdn.com/640558d3716c55af113c879f24ed307b.webp",
       "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/forja-action.svg?ref_type=heads",
       "config_url": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=1"
     }
