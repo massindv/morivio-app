@@ -7,16 +7,19 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg",
       "url": "https://www.youtube.com/@CNN/live",
       "offlineurl": "https://raw.githubusercontent.com/MassinDV/videos/main/offlintv.m3u8"
-    }
-  ],
-  "movies": [
+},
     {
-      "title": "Featured YouTube Movie",
-      "group": "Movies • YouTube",
-      "description": "Standalone feature film with description and cover/poster.",
-      "cover": "https://i.ytimg.com/vi/X6U3loWAiP4/maxresdefault.jpg",
-      "poster": "https://i.ytimg.com/vi/X6U3loWAiP4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=X6U3loWAiP4"
+      "id": "cartoony.live",
+      "title": "Cartoony TV",
+      "group": "Virtual Live • Cartoons",
+      "logo": "https://forja.ma/cartoony.png",
+      "config_url": "https://raw.githubusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
+    },
+    {
+      "id": "yt-movies-24-7",
+      "title": "YouTube Movies 24/7",
+      "group": "Virtual Live • Movies",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLlsgY43KD6KVhepcLHkVIC1UvJ3B7Edto"
     }
   ],
   "shows": [
