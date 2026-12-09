@@ -53,6 +53,7 @@
       "group": "Live Radio",
       "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
       "backgroundColor": "#1A2234",
+      "backgroundImage": "https://thumbs.odycdn.com/6cd5b80e18ffb0aab1319da628d4a783.webp",
       "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/ma-5-hd.svg?ref_type=heads",
       "url": "https://stream.zeno.fm/vqzasnxok3vvv.pls"
     },
