@@ -1,0 +1,56 @@
+{
+  "catalogName": "Rif Classic Virtual FM - Tracks",
+  "tracks": [
+    {
+      "title": "Mis Izemmouren",
+      "artist": "Rif Heritage",
+      "durationSec": 265,
+      "url": "https://odysee.com/@Rif:c/Mis-izemmouren:6",
+      "backgroundImage": "https://example.com/artist1.jpg",
+      "lyricsUrl": "https://raw.githubusercontent.com/user/repo/main/lyrics/mis_izemmouren.lrc"
+    },
+    {
+      "title": "Thaqim Khi Nouazrou",
+      "artist": "Rif Heritage",
+      "durationSec": 0,
+      "url": "https://archive.org/download/rifmusic-ai/rifmusic-ai/en/Thaqim-khi-nouazrou-v1.mp3",
+      "backgroundImage": "https://i.ibb.co/LDRtFJXY/image.png"
+    },
+    {
+      "title": "Thaqim Khi Nouazrou (Live)",
+      "artist": "Rif Heritage",
+      "durationSec": 0,
+      "url": "https://archive.org/download/rifmusic-ai/rifmusic-ai/en/Thaqim-khi-nouazrou-v2.mp3",
+      "backgroundImage": "https://i.ibb.co/LDRtFJXY/image.png"
+    },
+    {
+      "title": "Buydonan",
+      "artist": "Walid Mimoun",
+      "durationSec": 0,
+      "url": "https://archive.org/download/rifmusic-ai/rifmusic-ai/en/Walid-Mimoun-buydonan-v1.mp3",
+      "backgroundImage": "https://i.ibb.co/LDRtFJXY/image.png"
+    },
+    {
+      "title": "Nechin Asa",
+      "artist": "Walid Mimoun",
+      "durationSec": 0,
+      "url": "https://archive.org/download/rifmusic-ai/rifmusic-ai/en/walid-mimoun-nechin-asa-v1.mp3",
+      "backgroundImage": "https://i.ibb.co/LDRtFJXY/image.png"
+    },
+    {
+      "title": "Nechin Asa (Extended)",
+      "artist": "Walid Mimoun",
+      "durationSec": 0,
+      "url": "https://archive.org/download/rifmusic-ai/rifmusic-ai/en/walid-mimoun-nechin-asa-v2.mp3",
+      "backgroundImage": "https://i.ibb.co/LDRtFJXY/image.png"
+    },
+    {
+      "title": "الصلاة المشيشية",
+      "artist": "الشيخ عبد السلام بن مشيش",
+      "album": "أوراد وأذكار",
+      "durationSec": 0,
+      "url": "https://ia601403.us.archive.org/10/items/salat-machichiya/salat-machichiya.mp3",
+      "backgroundImage": "https://png.pngtree.com/png-vector/20241205/ourmid/pngtree-the-sufi-message-of-hazrat-inayat-khan-png-image_14639747.png"
+    }
+  ]
+}

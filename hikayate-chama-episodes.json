@@ -1,0 +1,25 @@
+{
+  "catalogName": "Hikayate Chama - Episodes",
+  "episodes": [
+    {
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "title": "حكايات شامة - الحلقة 1",
+      "poster": "https://i.ytimg.com/vi/6DCifc_DwO4/maxresdefault.jpg",
+      "introStartSec": 0,
+      "introEndSec": 85,
+      "outroStartSec": 1680,
+      "url": "https://www.youtube.com/watch?v=6DCifc_DwO4"
+    },
+    {
+      "seasonNumber": 1,
+      "episodeNumber": 2,
+      "title": "حكايات شامة - الحلقة 2",
+      "poster": "https://i.ytimg.com/vi/tQsNVEVXGYE/maxresdefault.jpg",
+      "introStartSec": 5,
+      "introEndSec": 90,
+      "outroStartSec": 1650,
+      "url": "https://www.youtube.com/watch?v=tQsNVEVXGYE"
+    }
+  ]
+}
