@@ -53,7 +53,7 @@
       "group": "Live Radio",
       "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
       "logo": "https://example.com/logo.png",
-      "backgroundImage": "https://thumbs.odycdn.com/223aa5494932e617c2dfcae9ba952dcd.webp",
+      "backgroundImage": "https://example.com/bg.jpg",
       "backgroundColor": "#1A2234",
       "url": "https://stream.zeno.fm/vqzasnxok3vvv.pls"
     },
@@ -64,16 +64,7 @@
       "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
       "logo": "https://example.com/rif-logo.png",
       "backgroundColor": "#16202A",
-      "tracks": [
-        {
-          "title": "Mis Izemmouren",
-          "artist": "Rif Heritage",
-          "durationSec": 265,
-          "url": "https://odysee.com/%D9%8A%D8%A7_%D9%84%D8%AE%D8%A7%D9%88%D8%A9_%D8%B1%D8%A7%D9%86%D9%8A_%D9%85%D8%B1%D9%8A%D8%B6_%D9%88%D8%AC%D9%8A%D8%AA:0",
-          "backgroundImage": "https://thumbs.odycdn.com/223aa5494932e617c2dfcae9ba952dcd.webp",
-          "lyricsUrl": "https://gitlab.com/massindv/subtitles/-/raw/main/yakhwat-ana-mrid.lrc"
-        }
-      ]
+      "tracks_config": "rif-virtual-tracks.json"
     }
   ],
   "shows": [
@@ -88,28 +79,7 @@
       "introStartSec": 0,
       "introEndSec": 85,
       "outroStartSec": 1680,
-      "episodes": [
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 1,
-          "title": "حكايات شامة - الحلقة 1",
-          "poster": "https://i.ytimg.com/vi/6DCifc_DwO4/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 85,
-          "outroStartSec": 1680,
-          "url": "https://www.youtube.com/watch?v=6DCifc_DwO4"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 2,
-          "title": "حكايات شامة - الحلقة 2",
-          "poster": "https://i.ytimg.com/vi/tQsNVEVXGYE/maxresdefault.jpg",
-          "introStartSec": 5,
-          "introEndSec": 90,
-          "outroStartSec": 1650,
-          "url": "https://www.youtube.com/watch?v=tQsNVEVXGYE"
-        }
-      ]
+      "episodes_config": "hikayate-chama-episodes.json"
     },
     {
       "title": "Hdidan",
@@ -122,178 +92,7 @@
       "introStartSec": 0,
       "introEndSec": 122,
       "outroLeadSec": 122,
-      "episodes": [
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 1,
-          "title": "Hdidan S1 EP 1",
-          "poster": "https://i.ytimg.com/vi/wst6GJ5T-CY/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=wst6GJ5T-CY"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 2,
-          "title": "Hdidan S1 EP 2",
-          "poster": "https://i.ytimg.com/vi/NEzmrq7YWFk/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=NEzmrq7YWFk"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 3,
-          "title": "Hdidan S1 EP 3",
-          "poster": "https://i.ytimg.com/vi/OODYq9CxvGQ/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=OODYq9CxvGQ"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 4,
-          "title": "Hdidan S1 EP 4",
-          "poster": "https://i.ytimg.com/vi/cICm16AaadA/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=cICm16AaadA"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 5,
-          "title": "Hdidan S1 EP 5",
-          "poster": "https://i.ytimg.com/vi/C-ROLj10BEY/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=C-ROLj10BEY"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 6,
-          "title": "Hdidan S1 EP 6",
-          "poster": "https://i.ytimg.com/vi/9GnfCY3ZFH8/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=9GnfCY3ZFH8"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 7,
-          "title": "Hdidan S1 EP 7",
-          "poster": "https://i.ytimg.com/vi/93HyDZxyBEU/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=93HyDZxyBEU"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 8,
-          "title": "Hdidan S1 EP 8",
-          "poster": "https://i.ytimg.com/vi/5msaAxSWE0k/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=5msaAxSWE0k"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 9,
-          "title": "Hdidan S1 EP 9",
-          "poster": "https://i.ytimg.com/vi/k3E9YwlariA/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=k3E9YwlariA"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 10,
-          "title": "Hdidan S1 EP 10",
-          "poster": "https://i.ytimg.com/vi/cSlVZMBFnQI/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=cSlVZMBFnQI"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 11,
-          "title": "Hdidan S1 EP 11",
-          "poster": "https://i.ytimg.com/vi/k-eUilPfRxQ/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=k-eUilPfRxQ"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 12,
-          "title": "Hdidan S1 EP 12",
-          "poster": "https://i.ytimg.com/vi/vbDKRdpnJWM/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=vbDKRdpnJWM"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 13,
-          "title": "Hdidan S1 EP 13",
-          "poster": "https://i.ytimg.com/vi/vRKEQl1TTxQ/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=vRKEQl1TTxQ"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 14,
-          "title": "Hdidan S1 EP 14",
-          "poster": "https://i.ytimg.com/vi/hrTp-t8CwfY/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=hrTp-t8CwfY"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 15,
-          "title": "Hdidan S1 EP 15",
-          "poster": "https://i.ytimg.com/vi/fzCRuX74tI0/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=fzCRuX74tI0"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 16,
-          "title": "Hdidan S1 EP 16",
-          "poster": "https://i.ytimg.com/vi/KCfA70yG8tM/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=KCfA70yG8tM"
-        },
-        {
-          "seasonNumber": 1,
-          "episodeNumber": 17,
-          "title": "Hdidan S1 EP 17",
-          "poster": "https://i.ytimg.com/vi/ALEEabOltJ4/maxresdefault.jpg",
-          "introStartSec": 0,
-          "introEndSec": 122,
-          "outroLeadSec": 122,
-          "url": "https://www.youtube.com/watch?v=ALEEabOltJ4"
-        }
-      ]
+      "episodes_config": "hdidan-episodes.json"
     }
   ]
 }
