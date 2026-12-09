@@ -72,7 +72,7 @@
       "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
       "backgroundColor": "#16202A",
       "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/forja-action.svg?ref_type=heads",
-      "config_url": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=0"
+      "config_url": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=1"
     }
   ],
   "shows": [
@@ -87,7 +87,7 @@
       "introStartSec": 0,
       "introEndSec": 85,
       "outroStartSec": 1680,
-      "episodes_config": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=0"
+      "episodes_config": "REPLACE_WITH_HIKAYATE_CHAMA_EPISODES_DROPBOX_URL&dl=1"
     },
     {
       "title": "Hdidan",
@@ -100,7 +100,7 @@
       "introStartSec": 0,
       "introEndSec": 122,
       "outroLeadSec": 122,
-      "episodes_config": "https://dl.dropboxusercontent.com/scl/fi/f1jx4ss1l2ivg0zbyx7in/hdidan-episodes.json?rlkey=poci9xabiyjyak29v7yvzmgx4&st=t3ielkzs&dl=0"
+      "episodes_config": "https://dl.dropboxusercontent.com/scl/fi/f1jx4ss1l2ivg0zbyx7in/hdidan-episodes.json?rlkey=poci9xabiyjyak29v7yvzmgx4&st=t3ielkzs&dl=1"
     }
   ]
 }
