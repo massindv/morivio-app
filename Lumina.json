@@ -1,5 +1,5 @@
 {
-  "catalogName": "Lumina Series & Movies Guide",
+  "catalogName": "Lumina Complete Hub",
   "live": [
     {
       "title": "CNN Live",
@@ -16,8 +16,24 @@
       "config_url": "https://dl.dropboxusercontent.com/scl/fi/bourexxnzuxnpxy0defh4/quran-tv.json?rlkey=xsnm38ym1nanoru4n9zdpp45l&st=jomkst2o&dl=0"
     },
     {
+      "id": "cartoony.live",
+      "title": "Cartoony TV",
+      "group": "Virtual Live • Cartoons",
+      "logo": "https://forja.ma/cartoony.png",
+      "config_url": "https://raw.githubusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
+    },
+    {
+      "id": "yt-movies-24-7",
+      "title": "YouTube Series 24/7",
+      "group": "Virtual Live • Series",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEh4uQ_hLVwM",
+      "introStartSec": 0,
+      "introEndSec": 122,
+      "outroLeadSec": 122
+    },
+    {
       "id": "odessy.live",
-      "title": "Odessy TV",
+      "title": "Odysee TV",
       "group": "Virtual Live • Cartoons",
       "logo": "https://forja.ma/cartoony.png",
       "config_url": "https://odysee.com/$/playlist/db09c787d157115a7a3dcd767a0977cd5d6abd3e"
@@ -28,19 +44,36 @@
       "group": "Virtual Live • Cartoons",
       "logo": "https://forja.ma/cartoony.png",
       "config_url": "https://rumble.com/playlists/eJ7TtXMa1Z8"
+    }
+  ],
+  "radios": [
+    {
+      "id": "zeno-live-1",
+      "title": "Rif Live Radio",
+      "group": "Live Radio",
+      "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
+      "logo": "https://example.com/logo.png",
+      "backgroundImage": "https://thumbs.odycdn.com/223aa5494932e617c2dfcae9ba952dcd.webp",
+      "backgroundColor": "#1A2234",
+      "url": "https://stream.zeno.fm/vqzasnxok3vvv.pls"
     },
     {
-      "id": "cartoony.live",
-      "title": "Cartoony TV",
-      "group": "Virtual Live • Cartoons",
-      "logo": "https://forja.ma/cartoony.png",
-      "config_url": "https://raw.githubusercontent.com/scl/fi/s3rk3cfobu2yts97gdqw8/cartoony-live.json?rlkey=qd76ak0esq9mlwnqql1udyy1x&st=nddwy9bs&dl=0"
-    },
-    {
-      "id": "yt-movies-24-7",
-      "title": "YouTube Movies 24/7",
-      "group": "Virtual Live • Movies",
-      "playlistUrl": "https://www.youtube.com/playlist?list=PLEh4uQ_hLVwM"
+      "id": "rif-virtual-radio",
+      "title": "Rif Classic Virtual FM",
+      "group": "Virtual Radio",
+      "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
+      "logo": "https://example.com/rif-logo.png",
+      "backgroundColor": "#16202A",
+      "tracks": [
+        {
+          "title": "Mis Izemmouren",
+          "artist": "Rif Heritage",
+          "durationSec": 265,
+          "url": "https://odysee.com/%D9%8A%D8%A7_%D9%84%D8%AE%D8%A7%D9%88%D8%A9_%D8%B1%D8%A7%D9%86%D9%8A_%D9%85%D8%B1%D9%8A%D8%B6_%D9%88%D8%AC%D9%8A%D8%AA:0",
+          "backgroundImage": "https://thumbs.odycdn.com/223aa5494932e617c2dfcae9ba952dcd.webp",
+          "lyricsUrl": "https://gitlab.com/massindv/subtitles/-/raw/main/yakhwat-ana-mrid.lrc"
+        }
+      ]
     }
   ],
   "shows": [
