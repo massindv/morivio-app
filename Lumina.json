@@ -42,7 +42,7 @@
       "id": "weestars.live",
       "title": "WeeStars TV",
       "group": "Virtual Live • Cartoons",
-      "logo": "https://forja.ma/cartoony.png",
+      "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/ma-9-tarifit-tv-hd.svg?ref_type=heads",
       "config_url": "https://rumble.com/playlists/eJ7TtXMa1Z8"
     }
   ],
@@ -53,7 +53,17 @@
       "group": "Live Radio",
       "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
       "backgroundColor": "#1A2234",
+	  "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/ma-5-hd.svg?ref_type=heads,
       "url": "https://stream.zeno.fm/vqzasnxok3vvv.pls"
+    },
+	{
+      "id": "moroccan-live-1",
+      "title": "Moroccan Desert",
+      "group": "Live Radio",
+      "description": "بث مباشر للأغاني الريفية على مدار الساعة.",
+      "backgroundColor": "#1A2234",
+	  "logo": "https://gitlab.com/massindv/logos/-/raw/main/bein/bein-sport-1-fr.svg?ref_type=heads",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLzb6hlFITl1YVdD77kvWx82CfMC39Rttt"
     },
     {
       "id": "rif-virtual-radio",
@@ -61,6 +71,7 @@
       "group": "Virtual Radio",
       "description": "راديو افتراضي متزامن مع كلمات الأغاني.",
       "backgroundColor": "#16202A",
+	  "logo": "https://gitlab.com/massindv/logos/-/raw/main/ma/forja-action.svg?ref_type=heads",
       "config_url": "https://dl.dropboxusercontent.com/scl/fi/stgsu6s79ca3djdvid5jp/rif-virtual-tracks.json?rlkey=9fwxh99kjz84z84eyz3ntvixb&st=bj5r1tw4&dl=0"
     }
   ],
